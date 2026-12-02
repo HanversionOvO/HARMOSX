@@ -1,0 +1,8 @@
+# Large payload binaries live in GitHub / GitCode Releases, never inside Git history
+payload.bin
+payload.bin.*
+*.iso
+*.img
+*.raw
+*.7z
+*.zip

@@ -1,0 +1,75 @@
+{
+  "kit_name": "HARMOSX-SingleOS-Kit",
+  "version": "v1.0.0-macOS-15.6.1-24G90",
+  "author": "HARMOSX by MikannQAQ",
+  "payload_header_crc32": "0xD1E5133A",
+  "chunk_count": 23040,
+  "esp_sha256": "c129ad568027fa04674524e9734ffe58e100b7d806b0c64f2b3e62b1bb073e5a",
+  "apfs_sha256": "32ad2789204158b12d8060bac8132032533560f36490ed964b39ab19104c2354",
+  "payload_concatenated_bytes": 13548177408,
+  "payload_concatenated_sha256": "423e863bff6e9acbc1758ce7d782e022e392b1c3fb1f4a56a10ea03d8671a419",
+  "tail_to_front_simulation_verified": true,
+  "verified_disk_sizes_gib": [
+    64,
+    128
+  ],
+  "repo_files": {
+    "一键安装 HARMOSX 单系统.cmd": {
+      "bytes": 686,
+      "sha256": "f37ca44bb40f31692ee02b3ec7e03e1b75c235d05b1ea9b670277b858d32f176"
+    },
+    "install-harmosx.ps1": {
+      "bytes": 26536,
+      "sha256": "ecfb4d06a8f1909d73818ad502ff3eb31828e7e5aee01d3ddb7b53e64b1f401f"
+    },
+    "BOOTAA64.EFI": {
+      "bytes": 71680,
+      "sha256": "7d28039be20322114d12e3c44f138816a46c892ce53d7e8b1833083f452ddcf5"
+    },
+    "README.md": {
+      "bytes": 6952,
+      "sha256": "23fa3e65db8b6c898ce7eee3189d967f93469e533508b9101c6325a2bd2627ef"
+    },
+    "LICENSE": {
+      "bytes": 1464,
+      "sha256": "42de86ba952f5173bb9ba3e68db24de50a4ace0f780e007d66f908e9710b8ff6"
+    }
+  },
+  "release_payload_parts": [
+    {
+      "name": "payload.bin.001",
+      "bytes": 1992294400,
+      "sha256": "e25ba9981934693a4d37ec3149e24ca6a07ee255b43a33c1c0ddeab7cfa1899d"
+    },
+    {
+      "name": "payload.bin.002",
+      "bytes": 1992294400,
+      "sha256": "00f2bb150360e484b86b22e352fc5bdb9676bce164905a4677c4adc8100cd283"
+    },
+    {
+      "name": "payload.bin.003",
+      "bytes": 1992294400,
+      "sha256": "6cadb90081c1ff5140b15590521f45b7477be3a26bbc5d199a97f3a5637958b1"
+    },
+    {
+      "name": "payload.bin.004",
+      "bytes": 1992294400,
+      "sha256": "5d759561f624e26982377b8ad750a0b3def64e059225e3e21dc0d6a67224f9fd"
+    },
+    {
+      "name": "payload.bin.005",
+      "bytes": 1992294400,
+      "sha256": "6e483b8a85b6251891de31b755521918a8c19a21fec7672324dd4478f2d40472"
+    },
+    {
+      "name": "payload.bin.006",
+      "bytes": 1992294400,
+      "sha256": "4e4226c2c167484a850dd81eda0d06add2154a31a37faf326f8dfecacd91bb6c"
+    },
+    {
+      "name": "payload.bin.007",
+      "bytes": 1594411008,
+      "sha256": "1c8d0fd22245392f2676e744443034bba82eddf7761d764f5d220afa2dad4463"
+    }
+  ]
+}
