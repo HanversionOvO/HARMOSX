@@ -38,7 +38,10 @@
 
 ## 文件清单
 
-本仓库仅包含安装脚本与 UEFI 安装器（约 `145 KiB`），系统载荷分片位于 **[Releases](https://github.com/HanversionOvO/HARMOSX/releases)** 页面：
+本仓库仅包含安装脚本与 UEFI 安装器（约 `150 KiB`），系统载荷分片位于 **Releases** 页面（国内推荐 GitCode，海外推荐 GitHub）：
+
+- **GitCode Releases（国内高速）**：https://gitcode.com/MikannQAQ/HARMOSX/releases
+- **GitHub Releases**：https://github.com/HanversionOvO/HARMOSX/releases
 
 | 文件 | 位置 | 说明 |
 | :--- | :--- | :--- |
@@ -46,7 +49,7 @@
 | `install-harmosx.ps1` | 本仓库 | 自动识别单文件 `payload.bin` 或分片 `payload.bin.001 ~ 007`，无感流式写入盘尾暂存区并设置一次性 UEFI 引导 |
 | `BOOTAA64.EFI` | 本仓库 | ARM64 UEFI 单系统自动安装器（`HARMOSX by MikannQAQ` 图形界面 + 逐块 LZ4 解压 + CRC32 校验） |
 | `manifest.json` | 本仓库 | 全文件及分片 `SHA-256` 校验清单 |
-| `payload.bin.001` ~ `payload.bin.007` | **[Releases](https://github.com/HanversionOvO/HARMOSX/releases)** | 7 个 `1900 MiB` 分片（总计 `12.62 GiB`），**无需手动合并、无需装 7-Zip** |
+| `payload.bin.001` ~ `payload.bin.007` | **Releases 页面** | 7 个 `1900 MiB` 分片（总计 `12.62 GiB`），**无需手动合并、无需装 7-Zip** |
 
 ---
 
@@ -59,7 +62,7 @@
 
 ### 2. 下载并放置文件到同一文件夹
 1. 下载本仓库全部文件（点击右上角 `Code → Download ZIP` 并解压，得到文件夹 `HARMOSX`）。
-2. 打开 **[Releases](https://github.com/HanversionOvO/HARMOSX/releases)** 页面，下载全部 7 个分片文件 **`payload.bin.001` ~ `payload.bin.007`**（或网盘单文件版 `payload.bin`），**直接放进刚才解压出来的同一个文件夹里**（不需要合并！）。
+2. 打开 **[GitCode Releases](https://gitcode.com/MikannQAQ/HARMOSX/releases)**（国内高速）或 **[GitHub Releases](https://github.com/HanversionOvO/HARMOSX/releases)** 页面，下载全部 7 个分片文件 **`payload.bin.001` ~ `payload.bin.007`**（或网盘单文件版 `payload.bin`），**直接放进刚才解压出来的同一个文件夹里**（不需要合并！）。
 3. 将整个文件夹通过 Oseasy 共享文件夹**复制到 Windows 虚拟机桌面**（请勿直接在共享网络盘中运行）。
 
 确认桌面文件夹里至少包含以下文件：
