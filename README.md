@@ -41,33 +41,30 @@
 
 ## 下载地址与文件清单
 
-本仓库仅包含安装脚本与 UEFI 安装器（约 `160 KiB`），系统载荷分片位于 **Releases** 页面（国内推荐 GitCode，海外推荐 GitHub）：
+**`v1.0.1` 推荐使用 Oseasy 本地直装 ISO**（无需先装 Windows，直接导入安装）：
 
-- **GitCode Releases（国内高速）**：https://gitcode.com/MikannQAQ/HARMOSX/releases
-- **GitHub Releases**：https://github.com/HanversionOvO/HARMOSX/releases
+- **`v1.0.1` 直装 ISO 镜像下载（QQ 文件分卷，推荐）**：https://qfile.qq.com/q/aexbQbiNI4
+- **GitHub Releases（更新日志与校验值）**：https://github.com/HanversionOvO/HARMOSX/releases
+- **GitCode 镜像仓库**：https://gitcode.com/MikannQAQ/HARMOSX
 
 | 文件 | 位置 | 说明 |
 | :--- | :--- | :--- |
-| `合成 Oseasy 直装 ISO.cmd` / `make-winpe-iso.sh` | 本仓库 | 将 Release 分片 10 秒无损合成为可直接导入 Oseasy 的 `winpe-HARMOSX-v1.0.1.iso` |
-| `一键安装 HARMOSX 单系统.cmd` | 本仓库 | Windows 虚拟机内原地替换一键提权启动入口 |
-| `install-harmosx.ps1` | 本仓库 | Windows 内流式写入盘尾暂存区并设置一次性 UEFI 引导（无需合并分片） |
+| `winpe-HARMOSX-v1.0.1.zip.001` ~ `.003` | **QQ 文件直链** | 分卷压缩包（`< 5 GB`/卷），解压 `.001` 即得可直接导入 Oseasy 的 `winpe-HARMOSX-v1.0.1.iso`（`13.55 GB`） |
+| `合成 Oseasy 直装 ISO.cmd` / `make-winpe-iso.sh` | 本仓库 | （可选）如使用分片构建，可将 `payload.bin.001~007` + `winpe-iso-prefix/suffix.bin` 合成为同一 ISO |
+| `一键安装 HARMOSX 单系统.cmd` | 本仓库 | （可选）Windows 虚拟机内原地替换一键提权启动入口 |
+| `install-harmosx.ps1` | 本仓库 | （可选）Windows 内流式写入盘尾暂存区并设置一次性 UEFI 引导 |
 | `BOOTAA64.EFI` | 本仓库 | ARM64 UEFI 单系统极速安装器（`74,240 B`） |
 | `manifest.json` | 本仓库 | 全文件及分片 `SHA-256` 校验清单 |
-| `payload.bin.001` ~ `payload.bin.007` | **Releases 页面** | 7 个 `1900 MiB` 分片（总计 `12.62 GiB`） |
-| `winpe-iso-prefix.bin` + `winpe-iso-suffix.bin` | **Releases 页面** | `4.65 MiB` ISO 封装头尾（配合 `payload.bin.001~007` 可无损拼出 `winpe-HARMOSX-v1.0.1.iso`） |
 
 ---
 
-## 安装方式（二选一）
+## 安装方式
 
 ### 方式一：Oseasy 本地镜像直接安装（推荐，无需先装 Windows！）
 
-1. 下载本仓库（`Code → Download ZIP` 解压）以及 `v1.0.1` Releases 中的 **`payload.bin.001` ~ `payload.bin.007`**、**`winpe-iso-prefix.bin`**、**`winpe-iso-suffix.bin`** 放在同一文件夹；
-2. 合成直装 ISO（约 10 秒，得到 `13.55 GB` 的 `winpe-HARMOSX-v1.0.1.iso`，**请勿修改开头的 `winpe` 文件名前缀**）：
-   - **Windows**：双击 `合成 Oseasy 直装 ISO.cmd`；
-   - **macOS / Linux / 鸿蒙终端**：运行 `sh make-winpe-iso.sh`；
-   - *(如果你是从网盘/分卷压缩包 `winpe-HARMOSX-v1.0.1.zip.001~003` 获取，直接解压 `.001` 即可得到同一个 `winpe-HARMOSX-v1.0.1.iso`)*。
-3. 把 `winpe-HARMOSX-v1.0.1.iso` 放到鸿蒙电脑的 **下载（Download）** 文件夹；
+1. 从 **QQ 文件直链**（https://qfile.qq.com/q/aexbQbiNI4）下载全部 3 个分卷（`winpe-HARMOSX-v1.0.1.zip.001` ~ `.003`）放到同一文件夹；
+2. 使用 7-Zip / WinRAR 等解压工具解压 `.001`，得到 `13.55 GB` 的 **`winpe-HARMOSX-v1.0.1.iso`**（**请勿修改开头的 `winpe` 文件名前缀**）；
+3. 把 `winpe-HARMOSX-v1.0.1.iso` 放到鸿蒙设备的 **下载（Download）** 文件夹；
 4. 打开原版 **Oseasy 虚拟机** → **新建虚拟机** → 选择 **导入本地镜像** → 选中 `winpe-HARMOSX-v1.0.1.iso`：
    - **CPU**：任意核数（`4 / 6 / 8` 核全自动适配）；
    - **内存**：建议 **`8 GB` 及以上**；
@@ -77,11 +74,9 @@
    - 进入 macOS 首次设置助理时，后台守护进程会自动向 Oseasy 上报「安装完成」并自动配置好 NAT 联网；
    - 走完设置助理进入桌面即可正常使用、联网与开关机（首次关机后 Oseasy 会自动弹出安装 ISO，之后每次开机均直接全屏 Retina 启动 macOS）。
 
-### 方式二：已有 Windows 虚拟机内一键零 U 盘原地替换
+### 方式二：已有 Windows 虚拟机内一键零 U 盘原地替换（适合旧版分片方式）
 
-1. 在 Oseasy 现有 Windows 11 ARM64 虚拟机中（磁盘 `≥ 64 GiB`，推荐 `128 GiB+`），把本仓库全部文件与 `v1.0.1` Releases 的 **`payload.bin.001` ~ `payload.bin.007`** 放到同一文件夹并复制到 **Windows 桌面**（无需合并分片，无需 7-Zip）；
-2. 双击 **`一键安装 HARMOSX 单系统.cmd`**，允许管理员权限，输入 **`YES`** 回车；
-3. 脚本自动完成校验、盘尾暂存与一次性 UEFI 引导并重启，随后自动写入单系统 macOS 并重启进入设置助理。
+如使用 `v1.0.1` 的 `payload.bin.001` ~ `.007` 分片，将其与本仓库文件放到 Windows 虚拟机桌面同一文件夹，双击 **`一键安装 HARMOSX 单系统.cmd`**，输入 **`YES`** 回车即可全自动原地替换。
 
 ---
 
