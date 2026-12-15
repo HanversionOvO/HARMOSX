@@ -2,12 +2,12 @@
   "kit_name": "HARMOSX-SingleOS-Kit",
   "version": "v1.0.1-macOS-15.6.1-24G90",
   "author": "HARMOSX by MikannQAQ",
-  "payload_header_crc32": "0x568599FC",
+  "payload_header_crc32": "0xADA11F4C",
   "chunk_count": 23040,
-  "esp_sha256": "ad9809d1a4e114a867524eeca841d8516813ed6fbbc62592a4cff835c6b5ad03",
-  "apfs_sha256": "32ad2789204158b12d8060bac8132032533560f36490ed964b39ab19104c2354",
-  "payload_concatenated_bytes": 13548177408,
-  "payload_concatenated_sha256": "8afb757558500efdcb5f40aa042e8123120a595773d578f3b5c04f0e541303bc",
+  "esp_sha256": "6f414f25f8cceb060fe57185215bf86aac2deb1f81462598776810fe1f8cef41",
+  "apfs_sha256": "9ac15e958be1fc62d4d5263c6caa5360339f007d2a05b12ba7f13a69cf0b1020",
+  "payload_concatenated_bytes": 13548328960,
+  "payload_concatenated_sha256": "d87b88a4ced9e6d8a88e43eb648eb77c2bf3ab71161782ac197b755fe0862de2",
   "tail_to_front_simulation_verified": true,
   "verified_disk_sizes_gib": [
     64,
@@ -22,13 +22,21 @@
       "bytes": 26536,
       "sha256": "ecfb4d06a8f1909d73818ad502ff3eb31828e7e5aee01d3ddb7b53e64b1f401f"
     },
+    "合成 Oseasy 直装 ISO.cmd": {
+      "bytes": 1190,
+      "sha256": "eee4fac0d0c2db8c5178a13f46d5946b2cc54d8e052bee2f782a73daf5088467"
+    },
+    "make-winpe-iso.sh": {
+      "bytes": 843,
+      "sha256": "209400b62bd5a65585c503b951084838bbd93061b283cdeca6d5526d5f8c80db"
+    },
     "BOOTAA64.EFI": {
-      "bytes": 71680,
-      "sha256": "7d28039be20322114d12e3c44f138816a46c892ce53d7e8b1833083f452ddcf5"
+      "bytes": 74240,
+      "sha256": "df507c0c9c3cb2c76fbb528c51ff18c365e0b9672ddc5e626d9aafd70b16eb37"
     },
     "README.md": {
-      "bytes": 8010,
-      "sha256": "8355117311320aaedfe2422af2585357568b3f1810595c1f0d63f223dbed51bb"
+      "bytes": 8450,
+      "sha256": "54e18c58079fd8de2f4f3a89c85d812a500d9f836c4a5869a85064ad96529753"
     },
     "LICENSE": {
       "bytes": 1464,
@@ -39,37 +47,52 @@
     {
       "name": "payload.bin.001",
       "bytes": 1992294400,
-      "sha256": "70fb997804a1c1bc4ac74b278ac39fbb6e9a9dc1c47f55fe7c93d83bbdc72d2e"
+      "sha256": "8b1d2daa15bd49f2e7bdfa40aab94e1195b0d41101e180ba8aa9510e0b1573d0"
     },
     {
       "name": "payload.bin.002",
       "bytes": 1992294400,
-      "sha256": "00f2bb150360e484b86b22e352fc5bdb9676bce164905a4677c4adc8100cd283"
+      "sha256": "a03afe3f5098712ce9f7930cfe8a056ea7a5ea4ef9521c6fdceb8c8631386f81"
     },
     {
       "name": "payload.bin.003",
       "bytes": 1992294400,
-      "sha256": "6cadb90081c1ff5140b15590521f45b7477be3a26bbc5d199a97f3a5637958b1"
+      "sha256": "461b3a0cd3c3ec89fb0c63a0dfba26a01f42ffe304fe7e19f40f705f100cf0a8"
     },
     {
       "name": "payload.bin.004",
       "bytes": 1992294400,
-      "sha256": "5d759561f624e26982377b8ad750a0b3def64e059225e3e21dc0d6a67224f9fd"
+      "sha256": "2e25a87d191498c28c55a11f594b3870ff31e43872ca6521452d5892a0fc29d9"
     },
     {
       "name": "payload.bin.005",
       "bytes": 1992294400,
-      "sha256": "6e483b8a85b6251891de31b755521918a8c19a21fec7672324dd4478f2d40472"
+      "sha256": "ac68408272928f92b30433f7bdf251613cbbce54e596a06bf1545f86616bf727"
     },
     {
       "name": "payload.bin.006",
       "bytes": 1992294400,
-      "sha256": "4e4226c2c167484a850dd81eda0d06add2154a31a37faf326f8dfecacd91bb6c"
+      "sha256": "67607ea896430e6c79104147f0746c6f8168572256ec23a279892276b03425c7"
     },
     {
       "name": "payload.bin.007",
-      "bytes": 1594411008,
-      "sha256": "1c8d0fd22245392f2676e744443034bba82eddf7761d764f5d220afa2dad4463"
+      "bytes": 1594562560,
+      "sha256": "79477b43fc1679fefaa1f87aafaf951b01b1f79830dd827a02d19faa86f36643"
     }
-  ]
+  ],
+  "direct_iso": {
+    "name": "winpe-HARMOSX-v1.0.1.iso",
+    "bytes": 13553207296,
+    "sha256": "104f412a10b393050a38f93525bf8b87a4ace8984c0d8093538f61e5ad27d16f",
+    "prefix": {
+      "name": "winpe-iso-prefix.bin",
+      "bytes": 4798464,
+      "sha256": "28fea72c5bbde2922a504399a616e81eda31ad559fb693f45b714f500f6ac1eb"
+    },
+    "suffix": {
+      "name": "winpe-iso-suffix.bin",
+      "bytes": 79872,
+      "sha256": "aa5a64c20f1ac8c186db1b7a7fb95d72ba0620d83e3ca0974e82f027eb6f0c75"
+    }
+  }
 }
