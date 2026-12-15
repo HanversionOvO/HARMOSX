@@ -1,13 +1,13 @@
 {
   "kit_name": "HARMOSX-SingleOS-Kit",
-  "version": "v1.0.0-macOS-15.6.1-24G90",
+  "version": "v1.0.1-macOS-15.6.1-24G90",
   "author": "HARMOSX by MikannQAQ",
-  "payload_header_crc32": "0xD1E5133A",
+  "payload_header_crc32": "0x568599FC",
   "chunk_count": 23040,
-  "esp_sha256": "c129ad568027fa04674524e9734ffe58e100b7d806b0c64f2b3e62b1bb073e5a",
+  "esp_sha256": "ad9809d1a4e114a867524eeca841d8516813ed6fbbc62592a4cff835c6b5ad03",
   "apfs_sha256": "32ad2789204158b12d8060bac8132032533560f36490ed964b39ab19104c2354",
   "payload_concatenated_bytes": 13548177408,
-  "payload_concatenated_sha256": "423e863bff6e9acbc1758ce7d782e022e392b1c3fb1f4a56a10ea03d8671a419",
+  "payload_concatenated_sha256": "8afb757558500efdcb5f40aa042e8123120a595773d578f3b5c04f0e541303bc",
   "tail_to_front_simulation_verified": true,
   "verified_disk_sizes_gib": [
     64,
@@ -27,8 +27,8 @@
       "sha256": "7d28039be20322114d12e3c44f138816a46c892ce53d7e8b1833083f452ddcf5"
     },
     "README.md": {
-      "bytes": 7165,
-      "sha256": "e3b0c027489d6a3bf1930adacbe674b364e523d49d4a34b2d9dfbc5a4577fbfd"
+      "bytes": 8010,
+      "sha256": "8355117311320aaedfe2422af2585357568b3f1810595c1f0d63f223dbed51bb"
     },
     "LICENSE": {
       "bytes": 1464,
@@ -39,7 +39,7 @@
     {
       "name": "payload.bin.001",
       "bytes": 1992294400,
-      "sha256": "e25ba9981934693a4d37ec3149e24ca6a07ee255b43a33c1c0ddeab7cfa1899d"
+      "sha256": "70fb997804a1c1bc4ac74b278ac39fbb6e9a9dc1c47f55fe7c93d83bbdc72d2e"
     },
     {
       "name": "payload.bin.002",
